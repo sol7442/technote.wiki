@@ -1,1 +1,1 @@
-Welcome to the technote wiki!
+Welcome sol'z IT Tech Note
